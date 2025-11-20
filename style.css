@@ -1,0 +1,519 @@
+/* FONTS */
+
+.open-sans-uniquifier {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+}
+
+.luxurious-script-regular {
+  font-family: "Luxurious Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+The Seasons Bold{
+font-family: "the-seasons", sans-serif;
+font-weight: 700;
+font-style: normal;
+}
+
+
+/* END OF FONTS */
+
+
+div.img{
+margin: -53px 2px;
+}
+
+
+h2{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 86px;
+}
+
+
+
+/* Centered text */
+.centered {
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 96px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+/* Container needed to position the button. Adjust the width as needed */
+.container.btn {
+  position: relative;
+  width: 50%;
+}
+/* Style the button and place it in the middle of the container/image */
+.container .btn a{
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.53);
+  color: white;
+  font-size: 16px;
+  padding: 15px 120px;
+  border-color: #ffffff;
+  border-width: 2px;
+  cursor: pointer;
+  border-radius: 0px;
+  border-style:solid;
+  text-decoration: none;
+}
+
+
+
+
+
+/* NAVIGATION BAR */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topnav {
+  position: relative;
+  overflow: hidden;
+  background-color: #ccb99a;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 70px 90px;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.topnav a:hover {
+  background-color: none;
+  color:#ffeed3;
+}
+
+
+/*---- LOGO FONT -----*/
+.topnav a.active {
+  background-color: none;
+  color: white;
+  font-family: "Luxurious Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 50px;
+}
+
+.topnav-centered a:hover {
+  background-color: none;
+  color: #ffeed3;
+}
+
+
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.topnav-right {
+  float: right;
+}
+
+/* Responsive navigation menu (for mobile devices) */
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+  
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+/*----- SHOP BY CATEGORY -----*/
+
+h3{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 52px;
+  text-align: center;
+  padding: 0%;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+nav.column {
+  float: left;
+  width: 15%;
+  padding: -78px;
+  margin-left: 120px;
+  margin-top: -60px;
+}
+
+nav.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.column img{
+  flex: 10%;
+  padding: 5%;
+}
+
+
+
+p a:hover{
+  background-color: none;
+  color:#F9DDC2;
+}
+
+.bottom .btn a{
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top: 179%;
+  left: 18%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #ac89649a;
+  color: #eddcc1;
+  font-size: 16px;
+  padding: 15px 110px;
+  border-color: #eddcc1;
+  border-width: 2px;
+  cursor: pointer;
+  border-radius: 0px;
+  border-style:solid;
+  text-decoration: none;
+}
+
+.bottom .btn a:hover{
+  background-color: none;
+  color:#7b5833;
+}
+
+
+
+.top .btn a{
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top: 179%;
+  left: 685px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #ac89649a;
+  color: #eddcc1;
+  font-size: 16px;
+  padding: 15px 110px;
+  border-color: #eddcc1;
+  border-width: 2px;
+  cursor: pointer;
+  border-radius: 0px;
+  border-style:solid;
+  text-decoration: none;
+}
+
+.top .btn a:hover{
+  background-color: none;
+  color:#7b5833;
+}
+
+
+.left .btn a{
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top: 179%;
+  left: 1060px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #ac89649a;
+  color: #eddcc1;
+  font-size: 16px;
+  padding: 15px 110px;
+  border-color: #eddcc1;
+  border-width: 2px;
+  cursor: pointer;
+  border-radius: 0px;
+  border-style:solid;
+  text-decoration: none;
+}
+
+.left .btn a:hover{
+  background-color: none;
+  color:#7b5833;
+}
+
+
+.right .btn a{
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top: 179%;
+  left: 1420px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: #ac89649a;
+  color: #eddcc1;
+  font-size: 16px;
+  padding: 15px 110px;
+  border-color: #eddcc1;
+  border-width: 2px;
+  cursor: pointer;
+  border-radius: 0px;
+  border-style:solid;
+  text-decoration: none;
+}
+
+.right .btn a:hover{
+  background-color: none;
+  color:#7b5833;
+}
+
+
+
+/*----- END OF SHOP BY CATEGORY -----*/
+
+
+
+/* ---- FOOTER ----*/
+.footer {
+  border: 250px;
+  border-style: solid;
+  border-color: #ccb99a;
+  background-color: #ccb99a;
+  margin-top: 530px;
+}
+.footer h1{
+  background-color: none;
+  color: white;
+  font-family: "Luxurious Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 65px;
+  margin-left: -190px;
+  margin-top: -200px;
+}
+
+.footer h2{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: -120px;
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+
+.footer p{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  margin-left: -120px;
+  margin-top: -10px;
+  padding-top: -15px;
+}
+
+.footer p a{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  margin-left: 2px;
+  padding-top: -15px;
+}
+
+.footer p a:hover{
+  background-color: none;
+  color: #ab8864;
+}
+
+.terms h3{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: -120px;
+  margin-top: -320px;
+}
+
+.terms p{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  text-decoration: underline;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  margin-left: 705px;
+  margin-top: -80px;
+  padding-bottom: 80px;
+}
+
+.footer h4{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: 1060px;
+  margin-top: -156px;
+  
+}
+
+.footer h5{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 1090px;
+  margin-top: -230px;
+  padding: -50px;
+}
+
+
+.footer h6{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration:underline;
+  font-size: 15px;
+  margin-left: 450px;
+  margin-top: -1000;
+  padding-top: -80px;
+}
+
+p{
+  margin-left: 650px;
+  margin-top: -1000;
+}
+
+.tob{
+  width: 10px;
+  position: relative;
+  top: -50px;
+  left: 715px;
+}
+
+.bob{
+  margin-left: 760px;
+  margin-top: -79px;
+  
+}
+
+.bot{
+   margin-left: 800px;
+  margin-top: -28px;
+}
+
+/* ---- END OF FOOTER ----*/
+
+
+/*------NEWSLETTER----*/
+
+/* Style the form element with a border around it */
+form {
+  border: 3px solid #ab8864;
+  font-family: "the-seasons", sans-serif;
+}
+
+/* Add some padding and a grey background color to containers */
+.container {
+  padding: 20px;
+  background-color: none;
+  margin-left: 1000px;
+}
+
+/* Style the input elements and the submit button */
+input[type=text] {
+  font-family: "the-seasons", sans-serif;
+  width: 140%;
+  padding: 10px;
+  margin: 20px 0;
+  margin-top: -60px;
+  display: inline-block;
+  border: 1px solid none;
+  box-sizing: border-box;
+}
+
+input[type=submit]{
+  font-family: "the-seasons", sans-serif;
+  width: 18%;
+  padding: 15px;
+  margin-left: 1020px;
+  display: inline-block;
+  border: 1px solid none;
+  box-sizing: border-box;
+}
+
+div.input{
+  background-color: none;
+}
+
+
+/* Style the submit button */
+input[type=submit] {
+  background-color: #ab8864;
+  color: white;
+  border: none;
+  font-size: 15px;
+}
+
+input[type=submit]:hover {
+  opacity: 0.8;
+}
+
+input[type=checkbox] {
+  margin-top: -5px;
+  font-family: "the-seasons", sans-serif;
+  font-size: 12px;
+}
+
+
+label{
+font-family: "the-seasons", sans-serif;
+font-size: medium;
+font-size: 13px;
+color: #957555;
+}
+
+
+/*------ END OF NEWSLETTER----*/

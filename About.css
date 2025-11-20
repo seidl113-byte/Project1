@@ -1,0 +1,389 @@
+The Seasons Bold{
+font-family: "the-seasons", sans-serif;
+font-weight: 700;
+font-style: normal;
+}
+
+.open-sans-uniquifier {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+}
+
+Novantique Serif Light{
+font-family: "novantique-serif", sans-serif;
+font-weight: 300;
+font-style: normal;
+}
+
+
+
+h1{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 94px;
+  margin-left: 20px;
+  margin-bottom: 18px;
+}
+
+h3 {
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 24px;
+  margin-left: 0%;
+  margin-bottom: 18px
+}
+
+.top-right {
+  position: absolute;
+  margin-left: 660px;
+  margin-top: -580px;
+
+}
+
+p{
+  border: 4px solid none;
+  border-radius: 15px;
+  padding: 10px;
+  inline-size: 870px;
+  overflow-wrap: break-word;
+  color: white;
+  font-family: "novantique-serif", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 18px;
+  margin-left: 500px;
+  margin-top: -30%;
+  line-height: 30px;
+  
+}
+
+br{
+  margin-left: 20px;
+}
+
+img{
+  position:initial;
+  left: -70px;
+  margin-top: .4%;
+  width: 35%;
+  border-color: #bc956e;
+  border-style: solid;
+  border-width: 10px;
+}
+
+.topnav-left {
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 72px;
+  position: absolute;
+  margin-top: .1px;
+  margin-left: 383px;
+  transform: translate(-50%, -50%);
+}
+
+
+
+
+
+
+
+
+
+
+/* NAVIGATION BAR */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topnav {
+  position: relative;
+  overflow: hidden;
+  background-color: #ccb99a;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 70px 40px;
+  text-decoration: none;
+  font-size: 17px;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.topnav a:hover {
+  background-color: none;
+  color:#ffeed3;
+}
+
+
+/*---- LOGO FONT -----*/
+.topnav a.active {
+  background-color: none;
+  color: white;
+  font-family: "Luxurious Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 48px;
+}
+
+.topnav-centered a:hover {
+  background-color: none;
+  color: #ffeed3;
+}
+
+
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.topnav-right {
+  float: right;
+}
+
+/* Responsive navigation menu (for mobile devices) */
+@media screen and (max-width: 600px) {
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+  
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+
+/* ---- FOOTER ----*/
+.footer {
+  border: 250px;
+  border-style: solid;
+  border-color: #ccb99a;
+  background-color: #ccb99a;
+  margin-top: 530px;
+}
+.footer h1{
+  background-color: none;
+  color: white;
+  font-family: "Luxurious Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 65px;
+  margin-left: -190px;
+  margin-top: -200px;
+}
+
+.footer h2{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: -120px;
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+
+.footer p{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  margin-left: -120px;
+  margin-top: -10px;
+  padding-top: -15px;
+}
+
+.footer p a{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  margin-left: 2px;
+  padding-top: -15px;
+}
+
+.footer p a:hover{
+  background-color: none;
+  color: #ab8864;
+}
+
+.terms h3{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: 690px;
+  margin-top: -325px;
+}
+
+.terms p{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  text-decoration: underline;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  margin-left: 696px;
+  margin-top: -35px;
+
+  padding-top: 30px;
+}
+
+.footer h4{
+  color: white;
+  font-family: "the-seasons", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: 1060px;
+  margin-top: -267px;
+  
+}
+
+.footer h5{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  margin-left: 1090px;
+  margin-top: -230px;
+  padding: -50px;
+}
+
+
+.footer h6{
+  font-family: "the-seasons", sans-serif;
+  color: white;
+  text-decoration:underline;
+  font-size: 15px;
+  margin-left: 450px;
+  margin-top: -1000;
+  padding-top: -80px;
+}
+
+p{
+  margin-left: 650px;
+  margin-top: -1000;
+}
+
+.blip img{
+  border: none;
+  width: 25px;
+  position: relative;
+  top: -20px;
+  left: 715px;
+}
+
+.lip img{
+  border: none;
+  width: 25px;
+  position: relative;
+  top: -56px;
+  left: 760px;
+}
+
+.pil img{
+  border: none;
+  width: 20px;
+  position: relative;
+  top: -92px;
+  left: 800px;
+}
+
+
+
+/* ---- END OF FOOTER ----*/
+
+
+/*------NEWSLETTER----*/
+
+/* Style the form element with a border around it */
+form {
+  border: 3px solid #ab8864;
+  font-family: "the-seasons", sans-serif;
+}
+
+/* Add some padding and a grey background color to containers */
+.container {
+  padding: 20px;
+  background-color: none;
+  margin-left: 1000px;
+}
+
+/* Style the input elements and the submit button */
+input[type=text] {
+  font-family: "the-seasons", sans-serif;
+  width: 140%;
+  padding: 10px;
+  margin: 20px 0;
+  margin-top: -60px;
+  display: inline-block;
+  border: 1px solid none;
+  box-sizing: border-box;
+}
+
+input[type=submit]{
+  font-family: "the-seasons", sans-serif;
+  width: 18%;
+  padding: 15px;
+  margin-left: 1020px;
+  display: inline-block;
+  border: 1px solid none;
+  box-sizing: border-box;
+}
+
+div.input{
+  background-color: none;
+}
+
+
+/* Style the submit button */
+input[type=submit] {
+  background-color: #ab8864;
+  color: white;
+  border: none;
+  font-size: 15px;
+}
+
+input[type=submit]:hover {
+  opacity: 0.8;
+}
+
+input[type=checkbox] {
+  margin-top: -5px;
+  font-family: "the-seasons", sans-serif;
+  font-size: 12px;
+}
+
+
+label{
+font-family: "the-seasons", sans-serif;
+font-size: medium;
+font-size: 13px;
+color: #957555;
+}
+
+/*------ END OF NEWSLETTER----*/
